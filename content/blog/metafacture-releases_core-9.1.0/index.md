@@ -8,7 +8,7 @@ authors: [{lastname: "Bülte",
 
 *Preamble*
 
-This post describes the new developments since the [release of metafacture-core 9.0.0](https://blog.metafacture.org/metafacture-releases_core-9.0.0/) in Octoer 2026.
+This post describes the new developments since the [release of metafacture-core 9.0.0](https://blog.metafacture.org/metafacture-releases_core-9.0.0/) in October 2026.
 
 For release notes with downloadable CLI runner, see [GitHub release of metafacture-core-9.1.0](https://github.com/metafacture/metafacture-core/releases/tag/metafacture-core-9.1.0).
 
@@ -24,4 +24,4 @@ For release notes with downloadable CLI runner, see [GitHub release of metafactu
 * Metafacture Runner: Make exception handling optional in Flux CLI [#799](https://github.com/metafacture/metafacture-core/issues/799)
 
 
-**Full Changelog**: https://github.com/metafacture/metafacture-core/compare/metafacture-core-8.0.1...metafacture-core-9.0.0
+**Full Changelog**: https://github.com/metafacture/metafacture-core/compare/metafacture-core-9.0.0...metafacture-core-9.1.0
